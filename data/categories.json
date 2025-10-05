@@ -1,0 +1,22 @@
+[
+  {
+    "id": "books-media",
+    "name": "Books & Media"
+  },
+  {
+    "id": "electronics",
+    "name": "Electronics"
+  },
+  {
+    "id": "food-supplies",
+    "name": "Food & Supplies"
+  },
+  {
+    "id": "general-goods",
+    "name": "General Goods"
+  },
+  {
+    "id": "services",
+    "name": "Services"
+  }
+]
